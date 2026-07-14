@@ -30,7 +30,9 @@
 	}
 
 
-
+* {
+  border-radius: 0 !important;
+}
 
 .tabbrowser-tab[label^="New Tab"] .tab-icon-image {
       content: url("ff-std-alt.svg") !important;
@@ -42,14 +44,13 @@
 .browser-toolbar{
     background-color: var(--95grey) !important;
 }
-.tab-background[selected]{
+.tab-background{
  	box-shadow: var(--95convex)  !important;
 	border-radius:0 !important;
-    background-color: var(--95grey) !important;
     background-image: none !important;
 }
-.tab-background{
-    border-radius: 0px !important;
+.tab-background[selected]{
+  background-color: var(--3d-light) !important
 }
 .tab-content{
     color: var(--button-colour) !important;
@@ -71,16 +72,13 @@
 #urlbar[focused="true"]:not([suppress-focus-border]) > #urlbar-background, #searchbar:focus-within{
     border:1px solid #000080 !important;
 }
-.toolbarbutton-1{
-    border-radius: 0px !important;
-    color: #0a0a0a !important;
-    fill: var(--button-colour) !important;
-}
+
 .toolbarbutton-icon{
-    border-radius: 0px !important;
+	border-radius:0 !important;
 }
 .toolbarbutton-1 > .toolbarbutton-icon, toolbar .toolbarbutton-1 > .toolbarbutton-text, toolbar .toolbarbutton-1 > .toolbarbutton-badge-stack{
-    border-radius: 0px !important; 
+  box-shadow: var(--95convex) !important;  
+  border-radius: 0px !important; 
 }
 .toolbarbutton-1:hover{
     border-radius: 0px !important;
@@ -102,4 +100,11 @@
 }
 #urlbar-searchmode-switcher {
 	background-color: transparent !important;
+}
+
+.titlebar-button {
+  padding: 1px !important;
+}
+.titlebar-button > .toolbarbutton-icon {
+  box-shadow: var(--95convex) !important;  
 }
