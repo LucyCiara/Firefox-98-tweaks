@@ -2,14 +2,15 @@
 
 :root{
 /* NORMAL BROWSING COLORS */
-	--95grey:#c9c9c9;
-	--home-bground:#E5E5E5;
-	--3d-darkest:#0a0a0a;
+	--95grey:#53273f;
+	--home-bground:#532721;
+	--3d-darkest:#0e0e15;
 	--3d-dark:#808080;
 	--3d-light:#dfdfdf;
 	--3d-lightest:#ffffff;
 	--urlbar-bg:#ffffff;
-	--button-colour:#0a0a0a;
+	--button-colour:#ad3233;
+
 
 
 /* Defines the 3d effects. */
